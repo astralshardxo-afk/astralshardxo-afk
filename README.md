@@ -1,6 +1,6 @@
-### I'm astralshardxo-afk — nice to meet you 👋
+### I'm Shania Irawan — nice to meet you 👋
 
-Happiest when a messy script turns into a clean little program — keeping it simple. Based in Garut.
+Happiest when a messy script turns into a clean little program — keeping it simple. Based in Garut, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Happiest when a messy script turns into a clean little program — keeping it si
         <li>🌍 Based in Garut</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Redis-be123c?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/Streams-be123c?style=for-the-badge&logoColor=white" alt="Streams" />
-        <img src="https://img.shields.io/badge/Lua%20scripting-be123c?style=for-the-badge&logoColor=white" alt="Lua scripting" />
-        <img src="https://img.shields.io/badge/RedisJSON-be123c?style=for-the-badge&logoColor=white" alt="RedisJSON" />
+        <img src="https://img.shields.io/badge/Redis-d757c7?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Streams-d757c7?style=for-the-badge&logoColor=white" alt="Streams" />
+        <img src="https://img.shields.io/badge/Lua%20scripting-d757c7?style=for-the-badge&logoColor=white" alt="Lua scripting" />
+        <img src="https://img.shields.io/badge/RedisJSON-d757c7?style=for-the-badge&logoColor=white" alt="RedisJSON" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Happiest when a messy script turns into a clean little program — keeping it si
 
 **Currently**
 
-- 🧑‍💻 pairing on a small fix
-- 📚 rereading the parts I skipped
-- 🍜 noodles as a reward
+- 🎧 one playlist, one long refactor
+- 📦 shipping a tiny release
+- 🧪 reproducing a bug in a minimal script
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/astralshardxo-afk?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/astralshardxo-afk"><img src="https://img.shields.io/badge/GitHub-@astralshardxo--afk-be123c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/astralshardxo-afk"><img src="https://img.shields.io/badge/GitHub-@astralshardxo--afk-d757c7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Most of this is scratch work. Use it if it saves you an hour.</sub>
+<sub>Good to see you here — hope you have a good build today.</sub>
